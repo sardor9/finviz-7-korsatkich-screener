@@ -1,25 +1,19 @@
-# Virtual muhit
+# Virtual environment (GitHub'ga yuklanmaydi, requirements.txt'dan qayta yaratiladi)
 venv/
-env/
 .venv/
+env/
 
-# Python cache
+# Python
 __pycache__/
-*.pyc
-*.pyo
+*.py[cod]
 
-# Natija fayllari (ixtiyoriy - agar CSV'ni ham saqlamoqchi bo'lsangiz, shu qatorni o'chiring)
+# Natijalar va muhit fayllari
+finviz_natija.csv
 *.csv
+.env
 
-# IDE sozlamalari
+# Muharrir / OS
 .vscode/
 .idea/
-
-# OS fayllari
 .DS_Store
 Thumbs.db
-
-# Maxfiy ma'lumotlar (API kalitlar, parollar va h.k.)
-.env
-*.key
-config_secret.py
